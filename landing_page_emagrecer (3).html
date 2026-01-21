@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Oficial – Emagrecer Imediato 2.0 Black Friday</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #000;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1a1a1a 0%, #000 100%);
+            text-align: center;
+            padding: 60px 20px;
+            position: relative;
+        }
+
+        .hero h1 {
+            font-size: 3em;
+            color: #FFD700;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero .subtitle {
+            font-size: 1.5em;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .cta-button {
+            background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+            color: #000;
+            padding: 20px 40px;
+            font-size: 1.2em;
+            font-weight: bold;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            text-transform: uppercase;
+            box-shadow: 0 10px 30px rgba(255, 215, 0, 0.4);
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            margin: 20px 0;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(255, 215, 0, 0.6);
+        }
+
+        /* Trust Badge */
+        .trust-badge {
+            margin: 40px 0;
+            padding: 20px;
+        }
+
+        .trust-badge img {
+            max-width: 500px;
+            width: 100%;
+            height: auto;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background: #1a1a1a;
+            padding: 60px 20px;
+        }
+
+        .testimonial-card {
+            background: #2a2a2a;
+            padding: 30px;
+            margin: 30px 0;
+            border-radius: 15px;
+            border-left: 5px solid #FFD700;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .testimonial-image {
+            flex: 0 0 300px;
+        }
+
+        .testimonial-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .testimonial-content {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .testimonial-card h3 {
+            color: #FFD700;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .testimonial-card p {
+            line-height: 1.8;
+            color: #ddd;
+        }
+
+        /* Features Grid */
+        .features {
+            padding: 60px 20px;
+            background: #000;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s;
+            border: 2px solid transparent;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            border-color: #FFD700;
+        }
+
+        .feature-card img {
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            color: #FFD700;
+            margin: 20px 0;
+            font-size: 1.5em;
+        }
+
+        /* Additional Section */
+        .additional-section {
+            background: #1a1a1a;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .additional-section h2 {
+            font-size: 2.5em;
+            color: #FFD700;
+            margin-bottom: 40px;
+        }
+
+        .additional-content {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 40px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .additional-image {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .additional-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 15px;
+        }
+
+        .additional-text {
+            flex: 1;
+            min-width: 300px;
+            text-align: left;
+        }
+
+        .additional-features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .additional-feature-card {
+            text-align: center;
+        }
+
+        .additional-feature-card img {
+            width: 100%;
+            max-width: 200px;
+            height: auto;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .additional-feature-card h4 {
+            color: #FFD700;
+            margin-bottom: 10px;
+        }
+
+        /* Bonus Section */
+        .bonus-section {
+            background: #000;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .bonus-section h2 {
+            font-size: 2.5em;
+            color: #FFD700;
+            margin-bottom: 20px;
+        }
+
+        .bonus-intro {
+            max-width: 800px;
+            margin: 0 auto 40px;
+        }
+
+        .bonus-intro img {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 15px;
+        }
+
+        .bonus-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .bonus-card {
+            background: #2a2a2a;
+            padding: 25px;
+            border-radius: 15px;
+            border: 3px solid #FFD700;
+        }
+
+        .bonus-card img {
+            width: 100%;
+            max-width: 200px;
+            height: auto;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .bonus-card h4 {
+            color: #FFD700;
+            margin: 15px 0;
+            font-size: 1.2em;
+        }
+
+        .bonus-badge {
+            background: #FFD700;
+            color: #000;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        /* Pricing Section */
+        .pricing {
+            background: linear-gradient(135deg, #000 0%, #1a1a1a 100%);
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .pricing h2 {
+            font-size: 2.5em;
+            color: #FFD700;
+            margin-bottom: 20px;
+        }
+
+        .price-box {
+            background: #2a2a2a;
+            padding: 50px;
+            border-radius: 20px;
+            max-width: 600px;
+            margin: 40px auto;
+            border: 3px solid #FFD700;
+        }
+
+        .old-price {
+            text-decoration: line-through;
+            color: #999;
+            font-size: 1.5em;
+        }
+
+        .current-price {
+            font-size: 4em;
+            color: #FFD700;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        .installment {
+            font-size: 1.2em;
+            color: #ddd;
+            margin-bottom: 30px;
+        }
+
+        .payment-badges img {
+            max-width: 800px;
+            width: 100%;
+            height: auto;
+            margin: 20px 0;
+        }
+
+        /* Guarantee Section */
+        .guarantee {
+            background: #1a1a1a;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .guarantee img {
+            max-width: 500px;
+            width: 100%;
+            height: auto;
+            margin: 40px auto;
+        }
+
+        /* Results Gallery */
+        .results-gallery {
+            background: #000;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .results-gallery h2 {
+            font-size: 2.5em;
+            color: #FFD700;
+            margin-bottom: 40px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .result-image {
+            background: #2a2a2a;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 2px solid #FFD700;
+        }
+
+        .result-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .result-before-after {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .result-before-after img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            border: 3px solid #FFD700;
+        }
+
+        /* FAQ Section */
+        .faq {
+            background: #1a1a1a;
+            padding: 60px 20px;
+        }
+
+        .faq h2 {
+            font-size: 2.5em;
+            color: #FFD700;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .faq-item {
+            background: #2a2a2a;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 10px;
+            border-left: 4px solid #FFD700;
+        }
+
+        .faq-item h4 {
+            color: #FFD700;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+
+        .faq-item p {
+            color: #ddd;
+            line-height: 1.6;
+        }
+
+        /* Final CTA */
+        .final-cta {
+            background: #000;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .final-cta h2 {
+            font-size: 2.5em;
+            color: #FFD700;
+            margin-bottom: 40px;
+        }
+
+        .final-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+
+        .final-gallery img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            border: 2px solid #FFD700;
+        }
+
+        /* Footer */
+        footer {
+            background: #000;
+            padding: 40px 20px;
+            text-align: center;
+            border-top: 2px solid #FFD700;
+        }
+
+        footer img {
+            max-width: 300px;
+            width: 100%;
+            height: auto;
+            margin: 20px 0;
+        }
+
+        footer p {
+            color: #999;
+            font-size: 0.9em;
+            margin: 10px 0;
+            line-height: 1.6;
+        }
+
+        .disclaimer {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background: #1a1a1a;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2em;
+            }
+            
+            .current-price {
+                font-size: 3em;
+            }
+            
+            .features-grid,
+            .bonus-grid,
+            .gallery-grid,
+            .final-gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .testimonial-card,
+            .additional-content {
+                flex-direction: column;
+            }
+
+            .additional-features {
+                grid-template-columns: 1fr;
+            }
+
+            .result-before-after {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Perca de 5 a 10Kg em 20 dias</h1>
+            <p class="subtitle">sem dietas malucas e sem gastar rios de dinheiro.</p>
+            <p style="font-size: 1.3em; margin: 30px 0;">
+                <strong>Conquiste seu corpo dos sonhos com o nosso poderoso Aplicativo</strong>, 
+                um método focado em uma alimentação de 20 Dias totalmente calculado especialmente para você!
+            </p>
+            <a href="https://pay.kirvano.com/a31b7584-39c9-419c-89a3-9c31dc019031?aff=7c7b064d-4bd4-4f73-89bb-7032b30fa7ba" class="cta-button">
+                SIM, EU QUERO EMAGRECER E PERDER GORDURA LOCALIZADA!
+            </a>
+            <div class="trust-badge">
+                <img src="https://metodosecarem20dias.com/wp-content/uploads/2023/10/Compra-1.png" alt="Compra Segura">
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5em; color: #FFD700; margin-bottom: 40px;">
+                Essas Mulheres tomaram uma atitude e conquistaram resultados
+            </h2>
+            
+            <div class="testimonial-card">
+                <div class="testimonial-image">
+                    <img src="https://metodosecarem20dias.com/wp-content/uploads/2023/10/Seg-a-Sab-09h-as-17h-1-2.png" alt="Depoimento 1">
+                </div>
+                <div class="testimonial-content">
+                    <h3>"Mesmo mãe e sem tempo para fazer a dieta eu consegui!"</h3>
+                    <p>
+                        "O Aplicativo Secar em 20 Dias, além de te fazer secar, mesmo após a gravidez, te proporciona um desafio alimentar simples que funciona, focado em uma reeducação especializada que mesmo na correria do dia a dia, me ajudou a secar 10kg. Recuperei minhas antigas roupas que não cabia mais, amei o chá, Muito obrigada"
+                    </p>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-image">
+                    <img src="https://metodosecarem20dias.com/wp-content/uploads/2023/10/Seg-a-Sab-09h-as-17h-2-1.png" alt="Depoimento 2">
+                </div>
+                <div class="testimonial-content">
+                    <h3>Mônica agora tem prazer em se olhar no espelho</h3>
+                    <p>
+                        "Graças ao chá secreto seca tudo, hoje eu sou apaixonada pelo meu corpo, sinceramente estou no melhor momento da minha vida, e graças ao Aplicativo hoje posso me olhar no espelho e me sentir bem novamente, tudo isso aplicando uma simples alimentação que me ajudou muito, hoje posso ir na praia com a minha filha sem me preocupar se outras pessoas vão rir de mim, graças ao Aplicativo eu consegui vencer isso. Muito obrigada!"
+                    </p>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="https://pay.kirvano.com/a31b7584-39c9-419c-89a3-9c31dc019031?aff=7c7b064d-4bd4-4f73-89bb-7032b30fa7ba" class="cta-button">
+                    QUERO FAZER PARTE E TER RESULTADOS IGUAIS!
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5em; color: #FFD700; margin-bottom: 20px;">
+                Nosso Método de Emagrecimento
+            </h2>
+            <p style="text-align: center; font-size: 1.3em; margin-bottom: 40px;">
+                Baseado em Alimentos Simples que você tem em casa; você terá acesso a muitas receitas como essas:
+            </p>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <img src="https://metodosecarem20dias.com/wp-content/uploads/2023/05/Design-sem-nome-1-1.png" alt="Sucos Detox">
+                    <h3>Sucos Detox Para Desintoxicar</h3>
+                    <p>Os estudos confirmam que além de reduzir o colesterol o Detox Também elimina gordura pelas fezes e urina</p>
+                </div>
+
+                <div class="feature-card">
+                    <img src="https://metodosecarem20dias.com/wp-content/uploads/2023/05/Design-sem-nome-2-1-1.png" alt="Chá Secreto">
+                    <h3>Chá Secreto Seca Tudo</h3>
+                    <p>As 20 Receitas dos Chás mais procurados do Brasil quando o assunto é perca de peso.</p>
+                </div>
+
+                <div class="feature-card">
+                    <img src="https://metodosecarem20dias.com/wp-content/uploads/2023/05/Design-sem-nome-3-1.png" alt="Bebidas Bomba">
+                    <h3>Bebidas Bomba</h3>
+                    <p>Ótimas bebidas para você armazenar e tomar durante o seu dia a dia, bebidas essas que ajudam a eliminar toda Gordura através das fezes</p>
+                </div>
+
+                <div class="feature-card">
+                    <img src="https://metodosecarem20dias.com/wp-content/uploads/2023/05/Design-sem-nome-4-1.png" alt="Sopas Milagrosas">
+                    <h3>Sopas Milagrosas</h3>
+                    <p>Ótima combinação para queimar gordura em uma sopa super gostosa que também serve para substituir refeições.</p>
+                </div>
+
+                <div class="feature-card">
+                    <img src="https://metodosecarem20dias.com/wp-content/uploads/2023/05/Design-sem-nome-5-1.png" alt="Shakes Funcionais">
+                    <h3>Shakes Funcionais</h3>
+                    <p>Shakes Nutritivos e ótimos para substituir refeições como café da manhã, esses shakes aumenta sua imunidade e sacia a sua fome</p>
+                </div>
+
+                <div class="feature-card">
+                    <img src="https://metodosecarem20dias.com/wp-content/uploads/2023/05/Design-sem-nome-6-1.png" alt="Marmitas Saudáveis">
+                    <h3>Marmitas Saudáveis</h3>
+                    <p>Aprenda a fazer suas marmitas fitness de forma 100% saudável, ideal para pessoas que não tem tempo de fazer suas refeições todos os dias, basta congelar e esquentar quando quiser</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Section -->
+    <section class="additional-section">
+        <div class="container">
+            <h2>AINDA TEM MAIS!</h2>
+            
+            <div class="additional-content">
+                <div class="additional-image">
+                    <img src="https://metodosecarem20dias.com/wp-content/uploads/2024/09/Design-sem-nome-1-1.png" alt="Aplicativo Completo">
+                </div>
+                <div class="additional-text">
+                    <p style="font-size: 1.2em; line-height: 1.8;">
+                        Além do nosso aplicativo super completo você ainda receberá diversas <strong>opções de Refeições, Cardápios, Listas de Compras, Alimentos e Calorias</strong> e muito mais, tudo pronto e organizado por calorias, tudo prático para imprimir e seguir sua dieta mais facilmente.
+                    </p>
+                </div>
+            </div>
+
+            <div class="additional-features">
+                <div class="additional-feature-card">
+                    <img src="https://metodosecarem20dias.com/wp-content/uploads/2024/09/1-1-1.png" alt="Fácil e Prático">
+                    <h4 style="color: #FFD700;">Fácil e Prático</h4>
+                    <p>Diversos planos personalizados para facilitar ainda mais a sua dieta, Café da manhã, Almoço, Laches da Tarde, Jantar, Ceia e muito mais.</p>
+                </div>
+                <div class="additional-feature-card">
+                    <img src="https://metodosecarem20dias.com/wp-content/uploads/2024/09/2-1-1.png" alt="Completo e Divertido">
+                    <h4 style="color: #FFD700;">Completo e Divertido</h4>
+                    <p>Você não precisa mais ter dificuldade para seguir uma dieta, basta imprimir os planos alimentares e colar na porta da geladeira ou deixar em algum lugar fácil, assim você nunca vai perder o foco.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it Works -->
+    <section class="features">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5em; color: #FFD700; margin-bottom: 20px;">
+                COMO FUNCIONA
+            </h2>
+            <p style="text-align: center; font-size: 1.2em; max-width: 800px; margin: 0 auto 40px; line-height: 1.8;">
+                Durante os próximos 20 dias você terá acesso ao passo a passo completo capaz de eliminar toda gordura indesejada, <strong>mudando seus hábitos mentais</strong>
+            </p>
+            <p style="text-align: center; font-size: 1.2em; margin-bottom: 30px;">
+                Após seguir o cronograma de 20 dias você irá:
+            </p>
+            <ul style="max-width: 600px; margin: 0 auto 40px; text-align: left; font-size: 1.1em; line-height: 2;">
+                <li>✓ Livrar-se da gordura que te incomoda</li>
+                <li>✓ Treinar sua mente para não sentir fome excessiva</li>
+                <li>✓ Aumentar a saciedade</li>
+                <li>✓ Comer comidas gostosas sem culpa</li>
+                <li>✓ Nunca mais sofrer com o efeito rebote</li>
+            </ul>
+            <p style="text-align: center; font-size: 1.2em; max-width: 800px; margin: 0 auto; line-height: 1.8;">
+                Se você seguir corretamente o cronograma e mesmo assim não tiver resultados expressivos Em até 7 Dias <strong>devolvemos TODO seu investimento sem burocracia.</strong>
+            </p>
+        </div>
+    </section>
+
+    <!-- Bonus Section -->
+    <section class="bonus-section">
+        <div class="container">
+            <div class="bonus-intro">
+                <img src="https://metodosecarem20dias.com/wp-content/uploads/2024/12/Design-sem-nome-_1_-576x1024.webp" alt="Bônus">
+            </div>
+            
+            <h2>GARANTA O MÉTODO SECAR EM 20 DIAS</h2>
+            <p style="font-size: 1.3em; margin-bottom: 40px;">
+                <strong>E GANHE 4 BÔNUS VALIOSOS E PODEROSOS</strong> PARA Acelerar o seu Emagrecimento.
+            </p>
+
+            <div class="bonus-grid">
+                <div class="bonus-card">
+                    <img src="https://metodosecarem20dias.com/wp-content/uploads/2024/12/4.webp" alt="Alongamento">
+                    <span class="bonus-badge">BÔNUS</span>
+                    <h4>Alongamento e Mobilidade</h4>
+                    <p>Explore a nova dimensão da saúde e bem-estar com nossa variedade de exercícios de alongamento e mobilidade. Transforme sua rotina com práticas cuidadosamente elaboradas para aprimorar flexibilidade, reduzir tensões e promover o equilíbrio físico.</p>
+                </div>
+
+                <div class="bonus-card">
+                    <img src="https://metodosecarem20dias.com/wp-content/uploads/2024/12/4-2.webp" alt="Low Carb">
+                    <span class="bonus-badge">BÔNUS</span>
+                    <h4>250 Receitas Low Carb</h4>
+                    <p>250 receitas low carb para uma jornada deliciosa e saudável. De pratos principais a sobremesas, descubra opções saborosas que se alinham ao estilo de vida de baixo carboidrato. Transforme sua cozinha e cuide da sua saúde de maneira incrivelmente gostosa.</p>
+                </div>
+
+                <div class="bonus-card">
+                    <img src="https://metodosecarem20dias.com/wp-content/uploads/2024/12/4-3.webp" alt="Gestantes">
+                    <span class="bonus-badge">BÔNUS</span>
+                    <h4>Treinos para Gestantes</h4>
+                    <p>Receba um circuito completo de mais de 15 treinos para gestantes com ajuda e auxílio da nossa personal</p>
+                </div>
+
+                <div class="bonus-card">
+                    <img src="https://metodosecarem20dias.com/wp-content/uploads/2024/12/4-1.webp" alt="Marmitas">
+                    <span class="bonus-badge">BÔNUS</span>
+                    <h4>Marmitas Fitness</h4>
+                    <p>Aprenda como preparar e armazenar marmitas Fit para facilitar ainda mais na sua alimentação e dieta de uma forma muito simples, ideal para quem não tem tempo de preparar as refeições sempre</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Gallery -->
+    <section class="results-gallery">
+        <div class="container">
+            <h2>Junte-se a mulheres que seguiram o guia</h2>
+            <p style="font-size: 1.3em; margin-bottom: 40px;">
+                CONHEÇA MULHERES REAIS QUE TOMARAM UMA ATITUDE E CONQUISTARAM UM CORPO SAUDÁVEL E UMA VIDA MUITO MAIS FELIZ.
+            </p>
+
+            <div class="gallery-grid">
+                <div class="result-image">
+                    <img src="https://metodosecarem20dias.com/wp-content/uploads/2024/04/WhatsApp-Image-2024-02-15-at-13.35.46.webp" alt="Resultado 1">
+                </div>
+                <div class="result-image">
+                    <img src="https://metodosecarem20dias.com/wp-content/uploads/2024/04/WhatsApp-Image-2024-02-15-at-13.35.47.webp" alt="Resultado 2">
+                </div>
+                <div class="result-image">
+                    <img src="https://metodosecarem20dias.com/wp-content/uploads/2024/04/WhatsApp-Image-2024-02-15-at-13.35.48-652x1024.webp" alt="Resultado 3">
+                </div>
+                <div class="result-image">
+                    <img src="https://metodosecarem20dias.com/wp-content/uploads/2024/04/WhatsApp-Image-2024-02-15-at-13.35.48-1-683x1024.webp" alt="Resultado 4">
+                </div>
+                <div class="result-image">
+                    <img src="https://metodosecarem20dias.com/wp-content/uploads/2024/04/WhatsApp-Image-2024-02-15-at-13.35.48-2-1-695x1024.webp" alt="Resultado 5">
+                </div>
+            </div>
+
+            <div class="result-before-after">
+                <img src="https://metodosecarem20dias.com/wp-content/uploads/2024/02/Antes-1.jpg" alt="Antes e Depois 1">
+                <img src="https://metodosecarem20dias.com/wp-content/uploads/2024/02/Antes-2.jpg" alt="Antes e Depois 2">
+            </div>
+
+            <div style="margin-top: 50px;">
+                <a href="https://pay.kirvano.com/a31b7584-39c9-419c-89a3-9c31dc019031?aff=7c7b064d-4bd4-4f73-89bb-7032b30fa7ba" class="cta-button">
+                    SIM, EU QUERO EMAGRECER E PERDER GORDURA LOCALIZADA!
+                </a>
+            </div>
+
+            <div class="payment-badges">
+                <img src="https://metodosecarem20dias.com/wp-content/uploads/2024/09/Compra-2-1024x164.png" alt="Formas de Pagamento">
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="oferta">
+        <div class="container">
+            <h2>LIBERAMOS UMA PROMOÇÃO IMPERDÍVEL</h2>
+            <p style="font-size: 1.3em; margin-bottom: 30px;">
+                SOMENTE HOJE. NÃO PERCA ESSA OPORTUNIDADE E ADQUIRA AGORA MESMO!
+            </p>
+
+            <div class="price-box">
+                <h3 style="color: #FFD700; margin-bottom: 20px;">O que você recebe:</h3>
+                <ul style="text-align: left; margin: 20px 0; line-height: 2;">
+                    <li>✓ Acesso Vitalício ao Aplicativo</li>
+                    <li>✓ Receita do Chá Seca Tudo</li>
+                    <li>✓ Plano Alimentar Para Impressão</li>
+                    <li>✓ Tabela de Acompanhamento</li>
+                    <li>✓ 1000 Receitas Detox e Lowcarb</li>
+                    <li>✓ Reeducação Alimentar 1200 Kcal</li>
+                </ul>
+
+                <div style="margin: 30px 0;">
+                    <p style="color: #FFD700; font-size: 1.5em; margin-bottom: 10px;">ÚLTIMAS VAGAS COM DESCONTO</p>
+                    <p style="color: #FFD700; font-size: 1.5em;">Oferta Imperdível! Apenas</p>
+                    <p class="current-price">R$ 97,00</p>
+                    <p class="installment">12x de R$ 9,94</p>
+                </div>
+
+                <a href="https://pay.kirvano.com/a31b7584-39c9-419c-89a3-9c31dc019031?aff=7c7b064d-4bd4-4f73-89bb-7032b30fa7ba" class="cta-button" style="width: 100%;">
+                    Sim, Eu quero começar agora!
+                </a>
+
+                <p style="margin-top: 20px; color: #ddd;">
+                    PAGAMENTO ÚNICO, SEM NENHUMA COBRANÇA EXTRA OU MENSALIDADES.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guarantee Section -->
+    <section class="guarantee">
+        <div class="container">
+            <h2 style="font-size: 2.5em; color: #FFD700; margin-bottom: 40px;">
+                RESULTADOS GARANTIDOS OU SEU DINHEIRO DE VOLTA!
+            </h2>
+            
+            <p style="max-width: 800px; margin: 40px auto; font-size: 1.2em; line-height: 1.8;">
+                Compre o Método Secar em 20 Dias Hoje e tenha um arrependimento de 7 Dias
+            </p>
+
+            <p style="max-width: 800px; margin: 40px auto; font-size: 1.2em; line-height: 1.8;">
+                Se você não gostar ou não se adaptar ao nosso método, basta enviar um e-mail para: 
+            </p>
+
+            <p style="max-width: 800px; margin: 40px auto; font-size: 1.2em; line-height: 1.8;">
+                Se sua mensagem for enviada dentro do prazo de 7 Dias iremos cancelar sua compra imediatamente e devolvemos todo o seu dinheiro
+            </p>
+
+            <img src="https://metodosecarem20dias.com/wp-content/uploads/2023/10/7-dias-de-garantia-degrade-1024x980.png" alt="7 Dias de Garantia">
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <h2>Perguntas Frequentes</h2>
+
+            <div class="faq-item">
+                <h4>Como eu vou receber esse guia?</h4>
+                <p>O acesso ao produto é de imediato para pagamentos por Cartão ou Pix.</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>Os Alimentos são Caros?</h4>
+                <p>Nossas receitas são muito fáceis e práticas, e você pode estar fazendo com ingredientes que você tem na sua casa</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>Tenho que pagar todo mês?</h4>
+                <p>Não, Não. Seu pagamento é apenas uma única vez</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>Existe alguma garantia que o programa funciona?</h4>
+                <p>Nós confiamos tanto em nossos estudos e pesquisas que lhe garantimos 7 dias de garantia incondicional!</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>Em quanto tempo vou ter resultados com o que vou aprender nesse programa?</h4>
+                <p>Em alguns dias depois de começar. Quanto mais você fizer disso parte de sua rotina diária, mais rápido você vai obter os resultados que deseja</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>Tudo é possível quando você se esforça! Você será a próxima a ter esses Resultados</h2>
+            
+            <div class="final-gallery">
+                <img src="https://metodosecarem20dias.com/wp-content/uploads/2024/09/5-1.png" alt="Resultado Final 1">
+                <img src="https://metodosecarem20dias.com/wp-content/uploads/2024/09/6-1.png" alt="Resultado Final 2">
+                <img src="https://metodosecarem20dias.com/wp-content/uploads/2024/09/3-2.png" alt="Resultado Final 3">
+                <img src="https://metodosecarem20dias.com/wp-content/uploads/2024/09/4.png" alt="Resultado Final 4">
+                <img src="https://metodosecarem20dias.com/wp-content/uploads/2024/09/1-1.png" alt="Resultado Final 5">
+                <img src="https://metodosecarem20dias.com/wp-content/uploads/2024/09/2-1.png" alt="Resultado Final 6">
+            </div>
+
+            <div style="margin-top: 50px;">
+                <a href="#oferta" class="cta-button">
+                    SIM, EU QUERO EMAGRECER E PERDER GORDURA LOCALIZADA!
+                </a>
+            </div>
+
+            <p style="margin-top: 30px; font-size: 1.1em;">
+                PAGAMENTO ÚNICO, SEM NENHUMA COBRANÇA EXTRA OU MENSALIDADES.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <img src="https://metodosecarem20dias.com/wp-content/uploads/2023/10/Design-sem-nome-30.png" alt="Logo">
+            
+            <div class="disclaimer">
+                <p><strong>AVISO LEGAL:</strong> "O conteúdo deste site é apenas para fins informativos e não pretende ser um substituto para aconselhamento médico profissional, diagnóstico ou tratamento. Sempre procure o conselho de seu médico ou outro profissional de saúde qualificado sobre uma condição médica, suspeita de condição médica e antes de iniciar qualquer dieta, exercício ou programa de suplementação, ou antes de tomar ou interromper qualquer medicação. A confiança em qualquer informação fornecida por este site e outras que aparecem no site é exclusivamente por sua conta e risco. O site e seu conteúdo são fornecidos "como estão".</p>
+                
+                <p style="margin-top: 20px;">Aviso: Este produto não garante a obtenção de resultados. Qualquer referência ao desempenho de uma estratégia não deve ser interpretada como uma garantia de resultados.</p>
+            </div>
+
+            <p style="margin-top: 30px;">® 2023 Método Secar em 20Dias 2.0 | TODOS OS DIREITOS RESERVADOS Copyright:</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll para links internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Animação de entrada dos elementos
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.feature-card, .bonus-card, .testimonial-card, .faq-item').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease-out';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
